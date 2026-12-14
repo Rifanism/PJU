@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+
+# misc
+.DS_Store
+*.pem
+.env
+.env*.local
+
+# storage uploads
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# logs & test results
+npm-debug.log*
+pnpm-debug.log*
+playwright-report/
+test-results/
